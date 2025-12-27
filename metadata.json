@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Character Call",
+  "description": "An immersive voice-based application where users can have real-time, low-latency conversations with various AI characters using the Gemini 2.5 Native Audio API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
